@@ -27,7 +27,7 @@ const menuItems = [
 
 const socialItems = [
   { label: 'GitHub', link: 'https://github.com/Satish2004' },
-  { label: 'LinkedIn', link: 'https://linkedin.com/in/satish-chandra' },
+  { label: 'LinkedIn', link: 'https://www.linkedin.com/in/satish-chandra-9844b5250?utm_source=share_via&utm_content=profile&utm_medium=member_android' },
   { label: 'Email', link: 'mailto:imsachandra@gmail.com' }
 ];
 

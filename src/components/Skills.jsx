@@ -71,7 +71,7 @@ const Skills = () => {
         Technical <span className="gradient-text">Arsenal</span>
       </h2>
 
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '3rem', maxWidth: '900px', margin: '0,0,10,11' }}>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '3rem', maxWidth: '900px', margin: '0 auto' }}>
         {categories.map((category, idx) => (
           <div key={idx}>
             <h3 style={{ fontSize: '1.25rem', marginBottom: '1.5rem', color: '#fff', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '0.5rem' }}>
@@ -86,10 +86,10 @@ const Skills = () => {
                   style={{
                     background: 'rgba(255, 255, 255, 0.03)',
                     border: '1px solid rgba(255, 255, 255, 0.1)',
-                    padding: 'clamp(0.5rem, 2vw, 0.75rem) clamp(1rem, 3vw, 1.5rem)',
+                    padding: '0.75rem 1.5rem',
                     borderRadius: '2rem',
                     color: 'var(--color-text)',
-                    fontSize: 'clamp(0.85rem, 3vw, 1rem)',
+                    fontSize: '1rem',
                     fontWeight: 500,
                     backdropFilter: 'blur(10px)',
                     boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)',
